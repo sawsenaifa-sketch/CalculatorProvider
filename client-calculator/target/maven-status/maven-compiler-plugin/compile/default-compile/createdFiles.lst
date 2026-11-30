@@ -1,0 +1,14 @@
+org\example\Calculator\ws\ObjectFactory.class
+org\example\Calculator\ws\SubResponse.class
+org\example\Calculator\ws\CalculatorInterface.class
+org\example\Calculator\ws\AddResponse.class
+org\example\Calculator\ws\MulResponse.class
+org\example\Calculator\ws\Add.class
+org\example\Calculator\ws\Mul.class
+org\example\Calculator\ws\Div.class
+org\example\Calculator\ws\CalculatorService.class
+org\example\Calculator\ws\DivResponse.class
+org\example\Main.class
+org\example\Calculator\ws\Sub.class
+org\example\Client.class
+org\example\Calculator\ws\package-info.class
